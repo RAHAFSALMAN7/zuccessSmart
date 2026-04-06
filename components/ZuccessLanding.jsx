@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import ZuccessShowcaseVideos from "@/components/ZuccessShowcaseVideos";
 
 const translations = {
   ar: {
@@ -54,6 +55,21 @@ const translations = {
       title: "المستقبل في متناول يدك",
       subtitle: "ابدأ رحلتك نحو منزل أذكى اليوم",
       btn: "تواصل معنا",
+    },
+    videos: {
+      prefix: "شاهد ",
+      accent: "ZUCCESS",
+      suffix: " في الواجهة",
+      subtitle: "لمحات حقيقية من التطبيق وتجربة الاستخدام اليومية.",
+      liveLabel: "مباشر",
+      controls: {
+        seekBack: "تخطٍ للخلف 5 ثوانٍ",
+        seekForward: "تخطٍ للأمام 5 ثوانٍ",
+        play: "تشغيل",
+        pause: "إيقاف",
+        volumeDown: "خفض الصوت",
+        volumeUp: "رفع الصوت",
+      },
     },
     footer: {
       tagline: "نظام المنازل الذكية المتكامل",
@@ -117,6 +133,21 @@ const translations = {
       title: "The Future Is Within Your Reach",
       subtitle: "Start your journey towards a smarter home today",
       btn: "Contact Us",
+    },
+    videos: {
+      prefix: "See ",
+      accent: "ZUCCESS",
+      suffix: " in Action",
+      subtitle: "Real glimpses from the app and everyday use.",
+      liveLabel: "Live",
+      controls: {
+        seekBack: "Skip back 5 seconds",
+        seekForward: "Skip forward 5 seconds",
+        play: "Play",
+        pause: "Pause",
+        volumeDown: "Volume down",
+        volumeUp: "Volume up",
+      },
     },
     footer: {
       tagline: "The Integrated Smart Home System",
@@ -452,6 +483,13 @@ export default function ZuccessLanding() {
           <div className="scroll-hint-dot" />
         </div>
       </section>
+
+      <ZuccessShowcaseVideos
+        headline={{ prefix: t.videos.prefix, accent: t.videos.accent, suffix: t.videos.suffix }}
+        subtitle={t.videos.subtitle}
+        liveLabel={t.videos.liveLabel}
+        controlLabels={t.videos.controls}
+      />
 
       <section className="sect feat-bg" id="features">
         <div className="sect-inner">
